@@ -1,0 +1,6206 @@
+{
+  "metadata": {
+    "last_updated": "2026-09-05T13:22:38.849721",
+    "train_ratio": 0.9,
+    "classes": [
+      "gofret",
+      "haku"
+    ],
+    "class_to_idx": {
+      "gofret": 0,
+      "haku": 1
+    },
+    "counts": {
+      "total": 1235,
+      "train": 1111,
+      "test": 124,
+      "train_by_class": {
+        "gofret": 375,
+        "haku": 736
+      },
+      "test_by_class": {
+        "gofret": 42,
+        "haku": 82
+      }
+    }
+  },
+  "train": [
+    {
+      "path": "dataset/gofret/gofret_20260904_210722_797_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210723_787_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210729_847_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210804_220_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210805_225_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210810_300_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210811_313_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210812_320_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210813_325_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210814_331_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210815_325_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210818_399_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210822_505_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210823_661_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210826_705_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210827_722_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210841_842_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210842_846_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210843_896_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210844_899_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210845_893_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210846_899_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210847_910_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210848_902_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210849_919_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210850_902_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210901_009_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210902_011_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214157_605_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214158_619_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214159_669_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214200_728_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214201_787_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214202_820_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214203_870_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214204_912_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214205_960_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214207_009_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214208_059_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214213_314_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214214_369_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214216_441_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214217_493_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214221_696_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214222_734_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214230_076_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214233_222_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214234_272_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214235_319_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214237_407_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214238_468_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214239_542_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214240_566_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214241_609_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214242_664_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214243_707_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214244_757_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214245_805_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214246_853_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214247_901_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214248_951_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214250_000_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214254_199_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214255_241_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214256_290_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214257_330_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_230701_350_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_003845_020_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_034430_145_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_035129_137_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070519_642_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070520_641_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070521_646_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070522_647_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070523_706_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070524_709_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070525_710_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070527_714_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070528_735_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070529_739_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070530_781_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070531_790_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070532_790_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070533_801_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070534_803_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070535_810_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070536_810_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070537_839_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070538_836_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070540_846_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070541_849_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070542_859_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070543_888_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070544_914_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070545_915_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070546_924_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070547_935_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070548_925_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070552_009_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070554_045_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070555_046_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070556_065_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070557_071_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070559_100_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070600_110_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070601_105_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070602_114_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070603_112_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070608_190_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_071932_009_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_071933_019_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_071934_020_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_071935_031_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_071938_039_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_072246_101_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_074259_667_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_074300_693_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_074301_685_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_074302_691_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_074303_690_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_074632_182_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080015_912_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080016_920_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080017_919_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080018_899_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080018_921_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080019_914_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080020_912_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080021_964_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080022_995_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080023_993_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080024_983_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080025_999_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080027_011_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080028_005_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080028_026_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080029_014_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080030_013_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080031_030_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080031_050_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080032_030_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080033_038_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080033_059_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080034_080_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080035_082_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080036_084_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080037_105_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080038_162_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080039_166_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080040_211_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080041_211_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080042_211_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080043_220_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080043_238_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080045_282_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080046_280_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080047_283_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080048_287_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080049_295_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080050_299_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080050_318_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080051_299_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080051_318_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080052_354_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080052_372_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080053_361_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080054_362_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080054_381_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080055_368_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080055_384_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080056_368_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080057_380_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080058_381_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080059_386_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080100_398_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080101_400_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080102_400_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080103_404_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080104_412_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080105_417_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080106_426_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080107_484_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080108_480_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080109_479_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080110_486_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080111_493_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080112_499_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080113_499_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080114_562_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080115_561_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080116_562_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080117_569_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080118_570_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080119_579_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080121_586_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080122_594_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080123_599_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080124_600_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080125_612_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080125_630_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080126_612_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080127_617_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080128_619_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080129_631_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080130_670_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080131_678_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080133_685_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080134_701_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080135_700_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080136_764_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080137_762_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080138_762_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080139_767_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080140_766_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080141_780_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080142_781_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080143_795_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080144_795_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080145_801_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080145_818_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080146_807_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080147_805_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080148_804_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080149_818_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080150_820_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080151_878_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080152_887_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080153_900_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080154_900_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080155_959_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080157_015_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080158_018_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080159_029_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080159_049_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080201_078_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080202_085_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080203_084_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080204_100_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080205_096_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080206_161_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080207_164_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080208_164_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080209_171_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080210_164_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080211_180_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080212_180_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080213_187_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080214_194_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080215_195_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080216_198_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080217_212_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080218_212_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080219_237_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080220_278_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080222_286_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080223_300_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080224_301_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080225_362_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080226_365_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080227_380_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080228_381_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080229_403_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080230_401_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080230_421_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080231_401_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080231_423_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080232_402_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080233_404_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080234_413_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080235_420_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080236_421_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080237_431_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080237_449_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080238_432_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080239_505_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080240_495_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080241_560_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080242_562_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080243_562_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080245_571_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080245_593_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080246_580_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080247_581_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080248_586_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080249_603_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080250_599_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080251_604_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080252_612_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080253_613_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080254_635_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080255_684_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080256_686_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080257_686_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080258_700_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080259_698_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080300_764_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080301_763_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080302_783_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080303_767_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080304_767_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080305_781_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080306_781_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080306_798_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080307_798_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080308_813_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080309_812_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080310_819_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080311_820_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080311_838_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080312_884_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080313_880_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080314_884_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080315_886_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080316_894_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080318_899_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080319_961_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080320_986_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080321_980_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080323_002_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080324_003_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080324_023_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080325_002_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080326_004_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080327_048_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080328_081_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080329_085_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080330_083_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080331_097_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080332_101_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080333_106_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080334_154_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080336_168_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080337_169_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080338_180_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080339_182_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080340_198_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080342_271_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_113225_046_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_113226_097_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_113228_197_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_113229_240_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_113232_388_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_113234_474_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_113236_576_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_113242_918_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_113243_923_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_113244_965_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_113246_012_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_113247_073_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_113248_119_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_113249_163_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_113250_218_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_113251_265_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_113252_311_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_113253_361_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_113254_392_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_113314_328_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_113452_916_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_113457_091_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_113458_145_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_113633_567_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_113745_917_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_114428_568_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_114429_616_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/haku_20260905_035128_048_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/haku_20260905_035130_145_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/haku_20260905_035131_172_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/haku_20260905_035131_189_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/haku_20260905_035132_190_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/haku_20260905_080341_218_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/haku_20260905_080343_279_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/haku_20260905_113453_948_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/haku_20260905_113456_048_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/haku_20260905_113746_968_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/haku_20260905_113748_011_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_033901_837_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_033930_767_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_033931_769_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_034618_936_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_040453_121_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_040556_762_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_040610_120_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_040612_139_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_040630_572_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_075940_498_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_075941_563_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_075943_560_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_075944_567_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_075946_578_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_075948_585_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_075949_598_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_075951_598_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_075952_610_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_075954_618_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_080003_761_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_080014_883_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_080023_017_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_080921_106_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_080928_199_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_081007_599_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_081016_669_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_081030_781_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_081527_619_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_081545_807_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_111912_660_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_111915_678_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_111917_689_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_111924_778_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_111926_880_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_111931_969_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_111938_041_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_111941_059_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_114347_675_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_114348_737_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_114349_772_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_114350_823_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_114351_887_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_114353_011_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_114354_029_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_114356_061_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260904_215452_421_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033317_709_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033318_735_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033319_743_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033320_775_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033321_790_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033322_808_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033323_835_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033324_911_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033325_938_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033326_959_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033327_973_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033328_989_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033330_011_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033331_037_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033332_109_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033333_136_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033334_147_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033336_188_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033337_213_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033338_234_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033339_311_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033340_339_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033342_372_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033343_389_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033344_403_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033345_437_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033346_512_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033347_536_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033348_561_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033349_567_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033350_592_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033351_611_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033352_636_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033353_717_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033354_736_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033355_746_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033356_775_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033357_791_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033358_812_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033359_836_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033400_912_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033401_935_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033402_946_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033403_972_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033404_991_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033406_007_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033407_036_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033408_112_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033409_137_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033411_175_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033412_191_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033413_208_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033414_237_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033417_345_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033418_370_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033420_414_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033421_438_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033422_509_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033424_544_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033425_572_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033426_588_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033427_609_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033428_639_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033429_714_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033430_738_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033431_744_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033432_771_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033433_791_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033434_813_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033436_907_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033437_925_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033438_958_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033439_970_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033440_988_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033442_014_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033443_036_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033444_110_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033445_134_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033446_147_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033447_170_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033448_180_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033449_205_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033450_235_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033451_308_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033452_335_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033453_346_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033454_373_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033455_388_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033456_408_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033459_522_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033501_576_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033502_615_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033503_622_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033504_634_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033506_723_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033507_746_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033508_776_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033509_789_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033511_836_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033512_907_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033514_944_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033515_970_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033516_987_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033518_006_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033519_036_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033520_106_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033521_134_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033522_146_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033523_170_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033524_188_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033525_205_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033526_235_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033527_307_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033528_325_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033532_361_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033533_370_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033534_388_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033535_408_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033536_433_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033537_515_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033538_569_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033539_554_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033540_575_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033541_588_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033542_613_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033543_625_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033544_626_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033546_658_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033547_707_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033548_725_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033549_746_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033550_769_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033551_792_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033553_836_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033554_907_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033555_935_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033556_945_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033557_971_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033558_988_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033600_005_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033601_038_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033602_105_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033603_135_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033605_171_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033606_190_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033607_211_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033608_226_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033609_307_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033610_335_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033611_346_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033612_370_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033613_380_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033614_404_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033615_425_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033618_557_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033619_568_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033620_607_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033621_622_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033623_709_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033624_707_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033625_714_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033626_713_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033627_725_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033628_740_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033629_771_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033631_811_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033633_919_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033634_934_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033635_951_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033636_951_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033637_952_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033638_957_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033639_988_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033640_995_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033641_991_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033642_991_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033644_008_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033647_128_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033647_156_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033648_146_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033649_186_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033650_192_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033651_203_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033652_228_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033653_261_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033654_331_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033655_358_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033656_367_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033658_411_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033659_431_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033700_459_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033702_561_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033704_593_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033705_615_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033706_662_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033707_800_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033708_807_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033709_807_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033710_835_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033711_865_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033712_935_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033713_951_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033714_970_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033717_019_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033718_031_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033719_062_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033720_134_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033721_149_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033722_173_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033723_187_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033724_216_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033725_233_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033726_255_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033727_337_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033728_351_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033729_371_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033730_397_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033731_408_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033732_439_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033733_453_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033734_532_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033735_564_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033736_575_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033737_599_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033738_641_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033739_641_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033740_697_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033741_737_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033742_753_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033744_802_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033745_817_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033747_852_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033748_936_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033749_961_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033750_987_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033751_998_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033753_020_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033754_041_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033755_052_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033756_134_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033757_167_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033758_176_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033759_201_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033800_214_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033801_235_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033802_263_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033803_338_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033804_354_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033805_374_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033806_400_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033807_419_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033809_456_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033810_537_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033813_603_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033814_636_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033815_653_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033816_699_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033817_735_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033818_753_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033819_772_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033820_799_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033821_810_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033822_835_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033823_855_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033824_941_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033825_961_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033826_977_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033827_999_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033829_017_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033830_041_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033833_166_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033834_171_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033836_217_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033837_220_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033838_220_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033840_234_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033841_263_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033842_334_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033843_364_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033844_373_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033845_404_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033847_436_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033848_455_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033849_531_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033850_565_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033852_601_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033853_608_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033854_668_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033855_672_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033855_703_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033856_739_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033857_755_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033859_799_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033900_821_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_034310_172_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_034311_191_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_034312_209_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_034314_256_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_034315_343_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_034316_345_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_034316_363_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_034317_374_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_034317_392_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_034318_391_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_035121_944_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_035121_959_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_035122_947_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_035123_972_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_035124_990_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_035126_009_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_035127_026_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_035209_027_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_035210_046_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_040558_793_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_040559_827_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_040600_894_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_040601_910_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_040602_943_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_040603_954_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_040605_995_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_040607_010_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_040608_091_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_040609_120_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_071929_990_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_071930_998_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_072244_097_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_072244_116_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080006_766_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080007_768_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080008_779_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080009_780_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080010_802_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080011_813_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080013_880_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080015_886_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080021_983_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080041_228_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080046_297_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080321_007_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080328_117_2.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080329_103_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080330_099_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080331_114_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080332_124_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080333_123_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080336_202_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080339_212_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080342_294_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080350_361_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080351_362_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080352_368_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080353_368_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080354_380_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080355_381_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080356_397_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080358_412_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080359_419_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080400_422_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080401_478_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080402_480_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080403_480_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080404_485_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080405_495_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080405_506_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080406_500_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080408_562_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080409_561_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080410_563_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080411_568_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080413_580_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080414_581_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080415_596_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080416_615_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080417_631_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080418_679_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080419_672_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080420_709_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080421_717_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080423_754_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080424_771_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080425_768_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080426_780_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080427_784_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080428_797_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080429_802_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080430_813_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080431_818_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080432_821_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080433_880_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080434_883_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080435_902_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080436_903_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080437_966_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080438_970_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080439_981_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080440_981_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080442_000_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080443_004_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080444_014_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080445_020_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080446_018_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080447_031_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080448_079_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080449_070_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080450_085_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080451_085_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080452_099_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080453_098_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080454_153_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080455_150_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080456_164_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080456_191_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080457_169_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080458_168_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080459_181_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080500_180_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080501_200_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080503_213_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080504_219_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080505_214_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080506_230_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080507_232_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080508_270_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080509_286_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080510_286_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080511_299_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080512_301_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080513_362_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080514_362_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080515_364_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080516_368_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080517_367_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080518_381_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080520_399_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080521_413_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080522_432_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080522_464_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080523_471_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080524_471_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080525_487_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080526_488_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080527_499_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080528_503_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080529_562_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080531_563_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080532_569_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080533_572_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080533_601_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080534_581_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080535_581_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080536_597_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080537_613_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080539_619_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080540_619_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080541_672_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080542_681_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080543_687_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080545_723_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080546_701_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080547_700_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080548_756_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080549_763_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080550_764_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080551_769_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080554_783_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080555_807_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080557_814_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080558_820_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080559_821_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080600_885_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080601_881_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080602_884_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080603_887_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080604_888_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080605_899_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080606_901_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080607_953_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080608_989_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080609_999_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080610_999_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080611_999_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080613_003_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080614_006_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080616_020_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080618_072_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080619_070_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080620_084_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080621_086_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080622_101_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080623_100_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080624_154_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080625_151_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080626_163_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080627_169_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080628_170_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080629_180_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080630_169_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080631_201_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080632_205_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080633_208_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080634_219_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080635_213_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080636_281_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080636_317_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080637_280_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080638_282_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080639_286_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080640_285_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080641_301_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080642_369_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080643_370_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080644_370_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080645_381_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080646_383_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080647_404_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080648_403_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080649_400_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080650_399_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080651_406_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080652_412_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080653_419_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080654_421_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080656_482_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080657_482_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080658_487_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080659_487_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080700_501_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080701_502_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080702_554_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080704_562_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080705_569_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080706_571_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080707_581_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080708_583_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080709_600_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080710_636_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080710_669_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080711_672_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080712_680_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080713_682_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080714_686_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080715_689_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080717_703_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080717_736_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080718_754_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080719_755_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080720_763_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080721_769_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080722_769_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080723_781_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080724_781_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080725_798_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080726_805_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080727_807_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080727_843_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080730_833_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080731_871_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080732_879_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080733_887_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080734_887_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080736_899_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080737_954_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080738_975_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080739_984_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080740_986_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080742_000_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080744_013_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080745_015_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080747_030_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080748_070_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080749_067_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080750_072_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080751_073_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080752_082_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080753_088_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080753_120_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080754_097_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080756_099_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080757_153_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080759_181_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080800_192_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080801_197_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080802_204_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080803_205_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080804_219_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080805_267_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080806_272_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080808_282_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080809_288_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080810_286_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080811_301_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080812_300_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080813_363_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080814_356_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080815_362_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080816_370_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080817_368_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080819_381_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080820_398_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080821_406_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080823_422_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080824_424_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080824_454_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080825_483_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080826_481_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080827_483_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080828_488_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080829_498_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080830_501_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080831_500_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080832_549_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080833_555_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080834_556_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080835_569_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080836_570_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080837_580_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080838_582_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080839_598_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080840_607_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080841_611_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080842_618_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080843_623_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080843_655_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080844_669_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080845_681_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080846_680_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080847_689_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080848_700_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080849_701_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080853_764_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080854_769_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080855_769_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080856_780_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080857_784_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080858_787_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080859_801_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080900_800_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080901_808_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080902_806_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080903_806_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080904_820_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080906_872_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080907_881_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080908_881_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080909_888_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080910_887_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080911_901_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080912_903_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080913_954_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080915_040_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080916_073_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080917_087_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080918_090_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_081000_561_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_081002_567_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_081003_568_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_101853_058_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_101854_060_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_101855_075_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_101857_090_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_101900_091_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_101901_099_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_101902_103_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_101903_109_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_101904_106_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_101905_114_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_101906_122_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_101907_127_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_101908_133_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_101909_137_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_101910_177_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_101911_185_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_101912_196_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_101913_189_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_101914_186_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_101915_207_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_101916_197_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_101917_261_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_101918_259_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_101919_262_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_101920_276_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_101921_266_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_101922_277_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_101923_279_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_101924_295_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_111908_640_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_111909_645_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_111910_646_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_111911_659_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_114318_320_0.png",
+      "label": 1,
+      "class_name": "haku"
+    }
+  ],
+  "test": [
+    {
+      "path": "dataset/gofret/gofret_20260904_210802_205_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210816_384_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210817_392_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210819_402_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_210820_410_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214212_315_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214215_403_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214224_834_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214236_368_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260904_214253_142_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_034432_201_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070514_601_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070539_839_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070549_981_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070551_009_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070553_048_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070558_102_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_070604_134_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080016_895_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080017_901_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080044_217_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080118_588_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080120_581_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080132_686_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080200_020_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080221_285_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080229_387_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080238_450_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080239_485_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080244_568_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080302_765_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080305_797_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080317_901_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080327_064_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080328_102_1.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_080335_149_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_113230_295_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_113233_431_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_113241_828_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/gofret_20260905_113902_465_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/haku_20260905_033902_852_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/gofret/haku_20260905_113455_017_0.png",
+      "label": 0,
+      "class_name": "gofret"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_071927_968_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_080924_168_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_080925_164_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_081015_632_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_111922_772_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_111928_946_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_111930_959_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/gofret_20260905_111933_976_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033335_175_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033341_345_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033410_157_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033415_313_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033416_326_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033419_374_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033423_535_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033435_835_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033457_433_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033458_508_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033505_709_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033510_809_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033513_926_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033529_349_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033530_346_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033531_348_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033545_635_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033552_804_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033604_147_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033616_507_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033617_532_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033622_669_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033632_833_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033645_026_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033646_044_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033657_393_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033701_532_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033703_573_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033716_000_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033743_772_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033746_839_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033808_439_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033811_555_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033812_577_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033831_056_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033832_139_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033835_200_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033839_231_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033846_409_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_033851_571_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_034313_254_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_040555_738_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_040557_786_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_040604_972_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_071926_908_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_071928_973_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080043_255_2.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080322_003_1.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080412_568_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080422_763_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080502_203_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080530_563_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080538_615_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080544_686_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080545_688_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080552_769_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080553_782_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080615_016_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080617_028_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080655_482_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080716_701_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080735_901_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080743_005_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080746_019_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080755_100_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080758_168_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080807_281_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080818_381_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080822_407_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080850_700_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080851_756_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080852_766_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_080905_822_0.png",
+      "label": 1,
+      "class_name": "haku"
+    },
+    {
+      "path": "dataset/haku/haku_20260905_101856_075_0.png",
+      "label": 1,
+      "class_name": "haku"
+    }
+  ]
+}

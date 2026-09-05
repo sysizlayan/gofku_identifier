@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+env/
+venv/
+ENV/
+
+# Mac OS files
+.DS_Store
+
+# ONNX Runtime telemetry files
+*.ses
+:memory:*
+
+# Training artifacts & models
+checkpoints/
+dataset/*
+
+
