@@ -368,6 +368,7 @@ def train(args):
             checkpoint_path=best_model_path,
             output_path=args.onnx_output,
             image_size=args.image_size,
+            dynamic_batch=args.dynamic_batch,
             with_softmax=True,
         )
 
@@ -402,6 +403,11 @@ def main():
     )
     parser.add_argument("--export-onnx", action="store_true", help="Automatically export best model to ONNX after training")
     parser.add_argument("--onnx-output", type=str, default="models/gofku_classifier.onnx", help="Path for exported ONNX file")
+    parser.add_argument(
+        "--dynamic-batch",
+        action="store_true",
+        help="Use dynamic batch size for ONNX export (default: static batch size 1 for Apple Neural Engine / CoreML)",
+    )
     parser.add_argument("--no-class-weights", action="store_true", help="Disable class imbalance loss weighting")
     parser.add_argument("--sync-only", action="store_true", help="Only sync splits JSON without running training")
 

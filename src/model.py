@@ -3,6 +3,7 @@ import torch.nn as nn
 from torchvision import models
 
 SUPPORTED_ARCHITECTURES = {
+    "mobilenet_v2": models.mobilenet_v2,
     "mobilenet_v3_large": models.mobilenet_v3_large,
     "mobilenet_v3_small": models.mobilenet_v3_small,
     "resnet18": models.resnet18,
@@ -44,6 +45,9 @@ class CatClassifier(nn.Module):
         if arch.startswith("mobilenet_v3"):
             in_features = base_model.classifier[3].in_features
             base_model.classifier[3] = nn.Linear(in_features, num_classes)
+        elif arch == "mobilenet_v2" or arch.startswith("efficientnet"):
+            in_features = base_model.classifier[1].in_features
+            base_model.classifier[1] = nn.Linear(in_features, num_classes)
         elif arch.startswith("resnet"):
             in_features = base_model.fc.in_features
             base_model.fc = nn.Linear(in_features, num_classes)
