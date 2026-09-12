@@ -18,6 +18,7 @@ from src.dataset import (
     CLASS_TO_IDX,
     CatDataset,
     compute_class_weights,
+    get_balanced_sampler,
     get_transforms,
     sync_splits,
 )
@@ -36,10 +37,12 @@ def get_default_device() -> torch.device:
 def calculate_metrics(
     all_preds: torch.Tensor, all_targets: torch.Tensor
 ) -> Dict[str, float]:
-    """Calculate accuracy and per-class precision, recall, and F1."""
+    """Calculate accuracy, balanced accuracy, and per-class precision, recall, and F1."""
     acc = (all_preds == all_targets).float().mean().item() * 100.0
 
     metrics = {"accuracy": acc}
+    recalls = []
+    f1s = []
     for idx, name in enumerate(CLASSES):
         tp = ((all_preds == idx) & (all_targets == idx)).sum().item()
         fp = ((all_preds == idx) & (all_targets != idx)).sum().item()
@@ -56,7 +59,11 @@ def calculate_metrics(
         metrics[f"{name}_precision"] = precision * 100.0
         metrics[f"{name}_recall"] = recall * 100.0
         metrics[f"{name}_f1"] = f1 * 100.0
+        recalls.append(recall * 100.0)
+        f1s.append(f1 * 100.0)
 
+    metrics["balanced_accuracy"] = sum(recalls) / len(recalls)
+    metrics["macro_f1"] = sum(f1s) / len(f1s)
     return metrics
 
 
@@ -214,11 +221,21 @@ def train(args):
     train_dataset = CatDataset(splits["train"], transform=train_transform)
     test_dataset = CatDataset(splits["test"], transform=eval_transform)
 
+    if not args.no_balanced_sampler:
+        train_sampler = get_balanced_sampler(splits["train"], num_classes=len(CLASSES))
+        train_shuffle = False
+        print("Batch Balancing     : WeightedRandomSampler (equal 50/50 Gofret vs Haku per mini-batch)")
+    else:
+        train_sampler = None
+        train_shuffle = True
+        print("Batch Balancing     : Standard uniform random shuffle (unbalanced batches)")
+
     # On Apple Silicon MPS, pin_memory=False avoids unnecessary warnings/overhead
     train_loader = DataLoader(
         train_dataset,
         batch_size=args.batch_size,
-        shuffle=True,
+        shuffle=train_shuffle,
+        sampler=train_sampler,
         num_workers=args.num_workers,
         pin_memory=False,
     )
@@ -230,18 +247,22 @@ def train(args):
         pin_memory=False,
     )
 
-    # Class-weighted loss to balance Haku (~818) and Gofret (~417)
-    if not args.no_class_weights:
+    # Class-weighted loss
+    # When WeightedRandomSampler is active, batches already contain a 50/50 distribution.
+    # If standard sampling is used, class_weights are enabled by default.
+    if args.use_class_weights or (args.no_balanced_sampler and not args.no_class_weights):
         class_weights = compute_class_weights(splits["train"], num_classes=len(CLASSES)).to(device)
         criterion = nn.CrossEntropyLoss(weight=class_weights)
-        print(f"Class-balanced weights for loss: {dict(zip(CLASSES, class_weights.tolist()))}")
+        print(f"Loss Function       : CrossEntropyLoss with class weights: {dict(zip(CLASSES, [round(w, 3) for w in class_weights.tolist()]))}")
     else:
         criterion = nn.CrossEntropyLoss()
+        print("Loss Function       : Standard CrossEntropyLoss (mini-batches balanced by sampler)")
 
     # Model instantiation
     arch = args.arch
     start_epoch = 1
     best_val_acc = 0.0
+    best_balanced_acc = 0.0
     best_val_loss = float("inf")
 
     model = get_model(arch=arch, num_classes=len(CLASSES), pretrained=True)
@@ -267,8 +288,9 @@ def train(args):
             scheduler.load_state_dict(chk["scheduler_state_dict"])
         start_epoch = chk["epoch"] + 1
         best_val_acc = chk.get("val_acc", 0.0)
+        best_balanced_acc = chk.get("metrics", {}).get("balanced_accuracy", best_val_acc)
         best_val_loss = chk.get("val_loss", float("inf"))
-        print(f"Resuming at epoch {start_epoch} (best previous val acc: {best_val_acc:.2f}%)")
+        print(f"Resuming at epoch {start_epoch} (best previous val acc: {best_val_acc:.2f}%, balanced acc: {best_balanced_acc:.2f}%)")
 
     elif args.fine_tune:
         if not os.path.exists(args.fine_tune):
@@ -313,17 +335,24 @@ def train(args):
         elapsed = time.time() - t0
 
         val_acc = metrics["accuracy"]
+        balanced_acc = metrics["balanced_accuracy"]
+        gofret_rec = metrics["gofret_recall"]
+        haku_rec = metrics["haku_recall"]
         gofret_f1 = metrics["gofret_f1"]
         haku_f1 = metrics["haku_f1"]
 
-        is_best = val_acc > best_val_acc or (val_acc == best_val_acc and val_loss < best_val_loss)
+        # Track best model by balanced accuracy to ensure fair recognition across both cats
+        is_best = balanced_acc > best_balanced_acc or (
+            balanced_acc == best_balanced_acc and val_loss < best_val_loss
+        )
         status_marker = "★ [BEST]" if is_best else ""
 
         print(
             f"Epoch {epoch:02d}/{args.epochs:02d} ({elapsed:.1f}s) | "
             f"Train Loss: {train_loss:.4f}, Acc: {train_acc:.1f}% | "
-            f"Test Loss: {val_loss:.4f}, Acc: {val_acc:.1f}% | "
-            f"Gofret F1: {gofret_f1:.1f}%, Haku F1: {haku_f1:.1f}% {status_marker}"
+            f"Test BalAcc: {balanced_acc:.1f}%, Acc: {val_acc:.1f}% | "
+            f"Gofret (Rec: {gofret_rec:.1f}%, F1: {gofret_f1:.1f}%) | "
+            f"Haku (Rec: {haku_rec:.1f}%, F1: {haku_f1:.1f}%) {status_marker}"
         )
 
         # Save last checkpoint
@@ -341,6 +370,7 @@ def train(args):
 
         # Save best model
         if is_best:
+            best_balanced_acc = balanced_acc
             best_val_acc = val_acc
             best_val_loss = val_loss
             save_checkpoint(
@@ -356,7 +386,7 @@ def train(args):
             )
 
     print("-" * 60)
-    print(f"Training Complete! Best Test Accuracy: {best_val_acc:.2f}%")
+    print(f"Training Complete! Best Test Balanced Accuracy: {best_balanced_acc:.2f}% (Raw Acc: {best_val_acc:.2f}%)")
     print(f"Best model checkpoint saved at: {best_model_path}")
 
     # Export to ONNX if requested
@@ -409,6 +439,16 @@ def main():
         help="Use dynamic batch size for ONNX export (default: static batch size 1 for Apple Neural Engine / CoreML)",
     )
     parser.add_argument("--no-class-weights", action="store_true", help="Disable class imbalance loss weighting")
+    parser.add_argument(
+        "--no-balanced-sampler",
+        action="store_true",
+        help="Disable WeightedRandomSampler and use standard uniform random shuffle",
+    )
+    parser.add_argument(
+        "--use-class-weights",
+        action="store_true",
+        help="Explicitly apply class weights to loss even when balanced sampler is active",
+    )
     parser.add_argument("--sync-only", action="store_true", help="Only sync splits JSON without running training")
 
     args = parser.parse_args()

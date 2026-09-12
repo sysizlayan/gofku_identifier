@@ -7,7 +7,7 @@ from typing import Dict, List, Optional, Tuple
 
 import torch
 from PIL import Image
-from torch.utils.data import Dataset
+from torch.utils.data import Dataset, WeightedRandomSampler
 from torchvision import transforms
 
 VALID_EXTENSIONS = {".jpg", ".jpeg", ".png", ".webp", ".bmp"}
@@ -169,6 +169,25 @@ def compute_class_weights(samples: List[Dict], num_classes: int = 2) -> torch.Te
         else:
             weights.append(1.0)
     return torch.tensor(weights, dtype=torch.float32)
+
+
+def get_balanced_sampler(samples: List[Dict], num_classes: int = 2) -> WeightedRandomSampler:
+    """
+    Create a WeightedRandomSampler that samples each class with equal probability (50/50 for binary),
+    mitigating batch-level majority class bias.
+    """
+    counts = [0] * num_classes
+    for s in samples:
+        counts[s["label"]] += 1
+
+    class_weights = [1.0 / c if c > 0 else 0.0 for c in counts]
+    sample_weights = [class_weights[s["label"]] for s in samples]
+    sampler = WeightedRandomSampler(
+        weights=torch.as_tensor(sample_weights, dtype=torch.double),
+        num_samples=len(samples),
+        replacement=True,
+    )
+    return sampler
 
 
 def get_transforms(image_size: int = 224) -> Tuple[transforms.Compose, transforms.Compose]:
